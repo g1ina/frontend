@@ -1,0 +1,94 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="icon" type="image/png" href="/assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="/assets/favicon/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&family=Inter:opsz,wght@14..32,600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=visibility,visibility_off" />
+    <link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <h1>РЕГИСТРАЦИЯ</h1>
+        </div>
+
+        <form id="registerForm" novalidate>
+            
+            <div class="input-group">
+                <label for="nickname">Логин</label>
+                <input type="text" id="nickname" name="nickname" autocomplete="nickname" placeholder="Введите ваш логин">
+                <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="Введите ваш Email">
+                <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Пароль</label>
+                <input type="password" id="password" name="password" autocomplete="new-password" placeholder="Введите ваш пароль">
+                <span class="material-symbols-outlined eyeicon" id="eyeicon-show" onclick="togglePass()">visibility</span>
+                <span class="material-symbols-outlined eyeicon" hidden id="eyeicon-hide" onclick="togglePass()">visibility_off</span>
+                <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="repeatPassword">Повторите пароль</label>
+                <input type="password" id="repeatPassword" name="repeatPassword" autocomplete="off" placeholder="Введите пароль повторно">
+                <span class="material-symbols-outlined eyeicon" id="eyeicon-show-repeat" onclick="togglePassRepeat()">visibility</span>
+                <span class="material-symbols-outlined eyeicon" hidden id="eyeicon-hide-repeat" onclick="togglePassRepeat()">visibility_off</span>
+                <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="fullName">ФИО</label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Введите ваше ФИО">
+                <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="studyGroup">Учебная группа</label>
+                <input type="text" id="studyGroup" name="studyGroup" placeholder="Введите вашу учебную группу">
+                <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="checkbox-item">
+                <input type="checkbox" class="checkbox-input" id="acceptToS" name="acceptToS" value=''>
+                <label for="acceptToS" class="checkbox-label">Я ознакомился с <a href="/legal?doc=TOS" class="basic-link">Пользовательским соглашением</a></label>
+                <div class="invalid-feedback"></div>
+            </div>
+            
+            <div class="buttons-container">
+                <button type="submit" class="form-button"><strong>Зарегистрироваться</strong></button>
+            </div>  
+
+            <div class="form-footer">
+                <span class="redirect-span login-redirect" name="login-redirect">Уже есть аккаунт?</span>
+                <a href="/login" class="basic-link" id="login-link">Войти</a>
+            </div>
+            
+
+        </form>
+    </div>
+
+    <div id="errorAlertPlaceholder" class="height-auto"></div>
+
+    <script src="assets/js/register.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
